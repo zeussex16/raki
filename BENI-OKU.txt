@@ -1,0 +1,9 @@
+﻿RAKI - developer: zeus - discord: zeussex.
+
+1) Eski raki-main klasorunun adini raki-eski yap.
+2) Bu zip'i cikar. raki-main icinde RAKI-DERLE.bat gorunmeli.
+3) KUR.bat (programlar zaten kuruluysa atla).
+4) RAKI-DERLE.bat calistir. Sari "manifest is stale" uyarisi normal. Yesil "Hazir" yazisini bekle.
+5) dist\raki-win64\raki-launcher.exe ac.
+6) Settings -> Launcher -> Folders: oyun klasorunu sec, Play.
+7) Paylasmak icin: dist\raki-win64.zip ve dist\SHA256SUMS.txt
